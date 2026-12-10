@@ -11,6 +11,6 @@
 
 ## 输出特性
 
-![不同栅压下的漏极电流与漏源电压曲线](figures/archived-output.png)
+![不同栅压下的漏极电流与漏源电压曲线](Output Characteristics.png)
 
 图中数据来自原模型文件保留的早期准费米能级扫描。
